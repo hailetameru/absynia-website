@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absynia | Modern Excellence, Deeply Rooted</title>
+    <meta name="description" content="Absynia blends Ethiopian heritage with modern digital innovation to provide premium solutions.">
+    <!-- Tailwind CSS for rapid, clean UI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display for that Heritage/Modern contrast -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        absynia: {
+                            deep: '#0D2A1F',    /* Deep Highland Green */
+                            gold: '#D4AF37',    /* Muted Luxury Gold */
+                            sand: '#F4F1EA',    /* Warm Neutral */
+                            charcoal: '#1A1A1A'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hero-gradient { background: linear-gradient(135deg, #0D2A1F 0%, #05110C 100%); }
+        .text-gradient { background: linear-gradient(to right, #D4AF37, #F4F1EA); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-absynia-sand text-absynia-charcoal font-sans overflow-x-hidden">
+
+    <!-- 1. NAVIGATION -->
+    <nav class="fixed w-full z-50 glass py-4 px-6 md:px-12 flex justify-between items-center transition-all duration-300" id="navbar">
+        <div class="text-2xl font-serif font-bold tracking-tighter text-white">
+            ABSYNIA<span class="text-absynia-gold">.</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium text-white/80 tracking-wide uppercase">
+            <a href="#about" class="hover:text-absynia-gold transition">About</a>
+            <a href="#services" class="hover:text-absynia-gold transition">Services</a>
+            <a href="#work" class="hover:text-absynia-gold transition">Portfolio</a>
+            <a href="#contact" class="hover:text-absynia-gold transition">Contact</a>
+        </div>
+        <a href="#contact" class="bg-absynia-gold text-absynia-deep px-6 py-2 rounded-full font-bold text-sm hover:scale-105 transition transform">GET STARTED</a>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative h-screen flex items-center justify-center hero-gradient text-white px-6 overflow-hidden">
+        <!-- Subtle Pattern Overlay -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+        
+        <div class="relative z-10 text-center max-w-4xl">
+            <h1 class="text-5xl md:text-8xl font-serif mb-6 leading-tight reveal">
+                Digital Excellence, <br> <span class="text-gradient">Rooted in Heritage.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-white/70 mb-10 max-w-2xl mx-auto reveal" style="transition-delay: 0.2s;">
+                Absynia merges the timeless wisdom of Ethiopian culture with world-class innovation to build the digital future.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4 reveal" style="transition-delay: 0.4s;">
+                <a href="#contact" class="bg-absynia-gold text-absynia-deep px-10 py-4 rounded-lg font-bold text-lg hover:bg-white transition shadow-xl">Join Absynia Today</a>
+                <a href="#services" class="border border-white/30 px-10 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TRUST BAR -->
+    <div class="bg-white py-10 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-center text-xs font-bold text-gray-400 uppercase tracking-widest mb-8">Trusted by Global Innovators</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale">
+                <span class="text-2xl font-bold italic">STRATEGY+</span>
+                <span class="text-2xl font-bold italic">NEXUS</span>
+                <span class="text-2xl font-bold italic">ADWA TECH</span>
+                <span class="text-2xl font-bold italic">ELEVATE</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. ABOUT SECTION -->
+    <section id="about" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="text-absynia-gold font-bold tracking-widest text-sm mb-4 uppercase">The Absynia Story</h2>
+                <h3 class="text-4xl md:text-5xl font-serif mb-6">Bridging Tradition and Tomorrow.</h3>
+                <p class="text-gray-600 leading-relaxed mb-8 text-lg">
+                    Inspired by the resilience and beauty of the Ethiopian Highlands, Absynia was born to bring a new standard of "Human-Centered Excellence" to the global stage. We don't just build products; we craft legacies.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition">
+                        <div class="text-absynia-gold text-2xl mb-2">✦</div>
+                        <h4 class="font-bold mb-1">Innovation</h4>
+                        <p class="text-xs text-gray-500">Pioneering new paths.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition border-t-2 border-absynia-gold">
+                        <div class="text-absynia-gold text-2xl mb-2">🛡️</div>
+                        <h4 class="font-bold mb-1">Heritage</h4>
+                        <p class="text-xs text-gray-500">Honoring our roots.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition">
+                        <div class="text-absynia-gold text-2xl mb-2">👑</div>
+                        <h4 class="font-bold mb-1">Excellence</h4>
+                        <p class="text-xs text-gray-500">Quality without compromise.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative reveal" style="transition-delay: 0.3s;">
+                <div class="aspect-square bg-absynia-deep rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1523821741446-edb2b68bb7a0?auto=format&fit=crop&q=80&w=800" alt="Culture and Tech" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-absynia-gold p-8 rounded-2xl shadow-xl hidden md:block">
+                    <p class="text-absynia-deep font-bold text-4xl">12+</p>
+                    <p class="text-absynia-deep text-sm font-medium">Years of Global Impact</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SERVICES -->
+    <section id="services" class="py-24 bg-absynia-deep text-white px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-serif mb-4">Our Offerings</h2>
+                <p class="text-white/60">Bespoke digital solutions designed for conversion and scale.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-10 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition group reveal">
+                    <div class="w-12 h-12 bg-absynia-gold rounded-lg mb-6 flex items-center justify-center text-absynia-deep text-2xl">⚡</div>
+                    <h4 class="text-2xl font-bold mb-4">Digital Transformation</h4>
+                    <p class="text-white/60 mb-6">We modernize your workflow with cutting-edge cloud infrastructure and AI integration.</p>
+                    <a href="#" class="text-absynia-gold font-bold group-hover:underline">Learn more →</a>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-10 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition group reveal" style="transition-delay: 0.2s;">
+                    <div class="w-12 h-12 bg-absynia-gold rounded-lg mb-6 flex items-center justify-center text-absynia-deep text-2xl">🎨</div>
+                    <h4 class="text-2xl font-bold mb-4">Creative Direction</h4>
+                    <p class="text-white/60 mb-6">High-end UI/UX and brand identities that resonate with premium global audiences.</p>
+                    <a href="#" class="text-absynia-gold font-bold group-hover:underline">Learn more →</a>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-10 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition group reveal" style="transition-delay: 0.4s;">
+                    <div class="w-12 h-12 bg-absynia-gold rounded-lg mb-6 flex items-center justify-center text-absynia-deep text-2xl">📈</div>
+                    <h4 class="text-2xl font-bold mb-4">Growth Strategy</h4>
+                    <p class="text-white/60 mb-6">Data-driven marketing and SEO funnels designed to maximize your ROI instantly.</p>
+                    <a href="#" class="text-absynia-gold font-bold group-hover:underline">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. VALUE PROP -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="flex-1 reveal">
+                <h2 class="text-4xl font-serif mb-6">Why Industry Leaders <br><span class="text-absynia-gold">Choose Absynia.</span></h2>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <div class="text-absynia-gold mt-1">✔</div>
+                        <div>
+                            <h5 class="font-bold">Unrivaled Speed</h5>
+                            <p class="text-gray-500 text-sm">Optimized assets and lean code ensure your site loads in under 1s.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="text-absynia-gold mt-1">✔</div>
+                        <div>
+                            <h5 class="font-bold">Cultural Authenticity</h5>
+                            <p class="text-gray-500 text-sm">Stand out with a brand voice that has soul and history.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="text-absynia-gold mt-1">✔</div>
+                        <div>
+                            <h5 class="font-bold">Security First</h5>
+                            <p class="text-gray-500 text-sm">Enterprise-grade encryption and validation for every user interaction.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex-1 w-full reveal" style="transition-delay: 0.3s;">
+                <div class="bg-absynia-sand p-2 rounded-3xl shadow-inner">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Dashboard" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="py-24 px-6 bg-absynia-sand relative overflow-hidden">
+        <div class="max-w-3xl mx-auto relative z-10 reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-serif mb-4">Start Your Journey</h2>
+                <p class="text-gray-600">Ready to redefine your digital presence? Let's build something iconic.</p>
+            </div>
+            <form class="space-y-6 bg-white p-8 md:p-12 rounded-3xl shadow-xl">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">Name</label>
+                        <input type="text" placeholder="Abebe Bikila" class="w-full bg-gray-50 border-none rounded-xl p-4 focus:ring-2 focus:ring-absynia-gold outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">Email</label>
+                        <input type="email" placeholder="hello@absynia.com" class="w-full bg-gray-50 border-none rounded-xl p-4 focus:ring-2 focus:ring-absynia-gold outline-none transition">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">Message</label>
+                    <textarea rows="4" placeholder="How can we help you?" class="w-full bg-gray-50 border-none rounded-xl p-4 focus:ring-2 focus:ring-absynia-gold outline-none transition"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-absynia-deep text-white py-5 rounded-xl font-bold hover:bg-absynia-gold hover:text-absynia-deep transition transform hover:-translate-y-1 shadow-lg uppercase tracking-widest">Send Message</button>
+                <p class="text-center text-xs text-gray-400 mt-4 italic">Guaranteed response within 24 hours.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-absynia-charcoal text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 border-b border-white/10 pb-12 mb-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-3xl font-serif font-bold mb-6">ABSYNIA<span class="text-absynia-gold">.</span></div>
+                <p class="text-white/50 max-w-sm mb-6">
+                    A modern Ethiopian-inspired digital brand blending tradition, innovation, and global excellence.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-absynia-gold transition">LinkedIn</a>
+                    <a href="#" class="hover:text-absynia-gold transition">Instagram</a>
+                    <a href="#" class="hover:text-absynia-gold transition">Twitter</a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-absynia-gold">Quick Links</h5>
+                <ul class="space-y-4 text-white/60 text-sm">
+                    <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-white transition">Case Studies</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-absynia-gold">Contact</h5>
+                <ul class="space-y-4 text-white/60 text-sm">
+                    <li>Addis Ababa, Ethiopia</li>
+                    <li>Global Remote HQ</li>
+                    <li>hello@absynia.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-white/30 text-xs">
+            © 2026 Absynia Digital Architectures. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- INTERACTIVITY SCRIPT -->
+    <script>
+        // 1. Scroll Reveal Animation
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // 2. Navbar Background Change on Scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-absynia-deep/95', 'shadow-xl', 'py-3');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('bg-absynia-deep/95', 'shadow-xl', 'py-3');
+                nav.classList.add('py-4');
+            }
+        });
+
+        // 3. Simple Form Handling
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Welcome to Absynia! We have received your inquiry.');
+        });
+    </script>
+</body>
+</html>
